@@ -1,5 +1,5 @@
 name: Home HQ
-version: "1.15.1"
+version: "1.15.2"
 slug: homehq
 image: ghcr.io/icrichards55/{arch}-addon-homehq
 description: Wall-frame dashboard (calendar, home control, photos) served from Home Assistant

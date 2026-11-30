@@ -1,5 +1,5 @@
 name: Home HQ
-version: "1.15.2"
+version: "1.16.0"
 slug: homehq
 image: ghcr.io/icrichards55/{arch}-addon-homehq
 description: Wall-frame dashboard (calendar, home control, photos) served from Home Assistant
@@ -9,8 +9,11 @@ init: false
 # Entered in the add-on's Configuration tab, so the key never goes into the app or either repository.
 options:
   drivenc_key: ""
+  alert_phones: ""
 schema:
   drivenc_key: password?
+  # notify service names, comma separated, e.g. mobile_app_my_phone
+  alert_phones: str?
 homeassistant_api: true
 ports:
   8080/tcp: 8080
